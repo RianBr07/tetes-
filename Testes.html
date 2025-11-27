@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Site Simples — Exemplo</title>
+  <meta name="description" content="Um site simples com HTML e CSS integrados, pronto para editar." />
+
+  <style>
+    /* Reset simples */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #222; }
+
+    /* Layout */
+    body { display: flex; flex-direction: column; min-height: 100vh; }
+    header { background: linear-gradient(90deg,#086fa1,#06b6d4); color: white; padding: 1.25rem 1rem; }
+    .container { width: min(1100px, 94%); margin: 0 auto; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+    .brand { font-weight:700; letter-spacing:0.4px; }
+    nav a { color: rgba(255,255,255,0.95); text-decoration:none; padding:0.35rem 0.6rem; border-radius:6px; }
+    nav a:hover { background: rgba(255,255,255,0.08); }
+
+    /* Hero */
+    .hero { display:flex; align-items:center; justify-content:space-between; gap:1.5rem; padding:2.25rem 0; }
+    .hero-text { max-width: 620px; }
+    .hero h1 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); margin-bottom:0.6rem; }
+    .hero p { margin-bottom:1rem; color: #eef7fb; }
+    .cta { display:inline-block; background:#fff; color:#036; padding:0.6rem 1rem; border-radius:10px; font-weight:600; text-decoration:none; }
+
+    /* Cards */
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:1rem; margin:1.25rem 0 2rem; }
+    .card { background:white; border-radius:10px; padding:1rem; box-shadow:0 6px 18px rgba(2,6,23,0.06); }
+    .card h3 { margin-bottom:0.5rem; }
+    .card p { color:#555; font-size:0.95rem; }
+
+    /* Form */
+    .contact { background: linear-gradient(180deg,#f7fefd,#ffffff); padding:1rem; border-radius:10px; }
+    .contact form { display:grid; gap:0.6rem; }
+    input, textarea { width:100%; padding:0.6rem; border:1px solid #d7eaf0; border-radius:8px; font-size:0.95rem; }
+    button { background:#086fa1; color:white; padding:0.6rem 0.8rem; border-radius:8px; border:0; cursor:pointer; font-weight:600; }
+    button:hover { opacity:0.95; }
+
+    /* Footer */
+    footer { margin-top:auto; background:#f6f9fb; padding:1rem 0; color:#334; }
+    .footer-inner { display:flex; justify-content:space-between; gap:1rem; align-items:center; flex-wrap:wrap; }
+
+    /* Responsivo */
+    @media (max-width:720px){
+      .hero { flex-direction:column; align-items:flex-start; }
+      nav { gap:0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">MeuSite</div>
+        <div class="navlinks">
+          <a href="#">Início</a>
+          <a href="#recursos">Recursos</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </nav>
+
+      <div class="hero">
+        <div class="hero-text">
+          <h1>Um site simples feito com HTML e CSS integrados</h1>
+          <p>Modelo limpo e responsivo para usar em trabalhos, protótipos ou para aprender. Edite os textos e estilos rapidamente.</p>
+          <a class="cta" href="#contato">Entre em contato</a>
+        </div>
+        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='180'><rect width='100%' height='100%' rx='12' fill='%23e6f7fb'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='%23086fa1' font-size='20'>Ilustração</text></svg>" alt="ilustração" style="border-radius:12px;max-width:40%;height:auto;">
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding:1.25rem 0;">
+    <section id="recursos">
+      <h
